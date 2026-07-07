@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bo Zhou Photography</title>
+  <meta name="description" content="Photography portfolio of Bo Zhou — film, Polaroid, travel, landscape, and quiet visual diaries." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">BO ZHOU</a>
+    <nav>
+      <a href="#gallery">Gallery</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Photography / Film / Travel</p>
+        <h1>Quiet images from roads, cities, and suspended moments.</h1>
+        <a class="button" href="#gallery">Enter Gallery</a>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-title">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Gallery</h2>
+      </div>
+      <div class="filters">
+        <span>All</span><span>Film</span><span>Polaroid</span><span>Landscape</span><span>Urban</span><span>Travel</span>
+      </div>
+      <div class="masonry">
+        <figure><img src="assets/photo-1.jpg" alt="Photography placeholder 1"><figcaption>Chicago, 2026</figcaption></figure>
+        <figure><img src="assets/photo-2.jpg" alt="Photography placeholder 2"><figcaption>Roadside Study</figcaption></figure>
+        <figure><img src="assets/photo-3.jpg" alt="Photography placeholder 3"><figcaption>Polaroid Diary</figcaption></figure>
+        <figure><img src="assets/photo-4.jpg" alt="Photography placeholder 4"><figcaption>Mountain Light</figcaption></figure>
+        <figure><img src="assets/photo-5.jpg" alt="Photography placeholder 5"><figcaption>City Silence</figcaption></figure>
+        <figure><img src="assets/photo-6.jpg" alt="Photography placeholder 6"><figcaption>Open Road</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="section-title">
+        <p class="eyebrow">Series</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="project-grid">
+        <article>
+          <h3>American Roads</h3>
+          <p>Long-distance landscapes, gas stations, winter highways, and the strange intimacy of being in transit.</p>
+        </article>
+        <article>
+          <h3>Polaroid Diary</h3>
+          <p>Instant photographs as fragile chemical records of light, memory, and small daily scenes.</p>
+        </article>
+        <article>
+          <h3>Cities in Silence</h3>
+          <p>Urban frames with emptiness, geometry, night light, and a cinematic sense of pause.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-title">
+        <p class="eyebrow">About</p>
+        <h2>Bo Zhou</h2>
+      </div>
+      <p>Bo Zhou is a photographer and medicinal chemist based in the United States. His visual work focuses on travel, solitude, landscapes, film photography, Polaroid images, and moments suspended between science and memory.</p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-title">
+        <p class="eyebrow">Contact</p>
+        <h2>Prints / Collaborations / Notes</h2>
+      </div>
+      <p>Email: <a href="mailto:bozhoub@gmail.com">bozhoub@gmail.com</a></p>
+      <p>Instagram: <a href="https://instagram.com/bozhoub">@bozhoub</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Bo Zhou. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
